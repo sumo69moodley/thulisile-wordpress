@@ -1,0 +1,150 @@
+{
+  "version": "a5a3594f4c98",
+  "source": "https://thulisile.africa/",
+  "pages": [
+    {
+      "slug": "home",
+      "source": "index.html",
+      "title": "Home",
+      "doc_title": "Thulisile | Silence the Noise. Rise in Authenticity.",
+      "description": "Thulisile is more than a brand, it is a return to identity, culture, and truth. A space where the world quiets and the authentic self rises.",
+      "body_class": ""
+    },
+    {
+      "slug": "about",
+      "source": "about.html",
+      "title": "About Thulisile",
+      "doc_title": "About Thulisile | The Woman Behind the Movement",
+      "description": "A leader rooted in heritage, truth, and humanity, guiding people and organisations to rise boldly in authenticity.",
+      "body_class": ""
+    },
+    {
+      "slug": "blog",
+      "source": "blog.html",
+      "title": "Blog",
+      "doc_title": "Blog | Thulisile",
+      "description": "Essays, notes, and short pieces on stillness, identity, and leadership.",
+      "body_class": ""
+    },
+    {
+      "slug": "contact",
+      "source": "contact.html",
+      "title": "Bookings &amp; Contact",
+      "doc_title": "Bookings &amp; Contact | Thulisile",
+      "description": "Book a session with Thulisile or send us a message, we are here when you are ready.",
+      "body_class": ""
+    },
+    {
+      "slug": "corporate-strategy",
+      "source": "corporate-strategy.html",
+      "title": "Organisational Authenticity",
+      "doc_title": "Organisational Authenticity | Thulisile",
+      "description": "Leadership. Culture. Strategy. Building organisations that lead with authenticity.",
+      "body_class": ""
+    },
+    {
+      "slug": "fun-to-fit",
+      "source": "fun-to-fit.html",
+      "title": "Fun to Fit",
+      "doc_title": "Fun to Fit | Thulisile",
+      "description": "Wellness reimagined through movement, joy, and balance.",
+      "body_class": ""
+    },
+    {
+      "slug": "life-journeys",
+      "source": "life-journeys.html",
+      "title": "Life Journeys",
+      "doc_title": "Life Journeys | Thulisile",
+      "description": "Navigate change with grace, purpose, and steady footing.",
+      "body_class": ""
+    },
+    {
+      "slug": "media",
+      "source": "media.html",
+      "title": "Media",
+      "doc_title": "Media | Thulisile",
+      "description": "Words, conversations, and quiet transmissions from the Thulisile movement.",
+      "body_class": ""
+    },
+    {
+      "slug": "offerings",
+      "source": "offerings.html",
+      "title": "Offerings",
+      "doc_title": "Offerings | Thulisile",
+      "description": "Four pillars that shape the journey: Fun to Fit, Reflections, Life Journeys, and Corporate Strategy.",
+      "body_class": ""
+    },
+    {
+      "slug": "partners",
+      "source": "partners.html",
+      "title": "Partners &amp; Clients",
+      "doc_title": "Partners &amp; Clients | Thulisile",
+      "description": "Organisations and collaborators walking alongside Thulisile on the path of authenticity.",
+      "body_class": ""
+    },
+    {
+      "slug": "podcast",
+      "source": "podcast.html",
+      "title": "Podcast",
+      "doc_title": "Podcast | Thulisile",
+      "description": "An audio companion for long drives, quiet mornings, and in-between moments.",
+      "body_class": ""
+    },
+    {
+      "slug": "reflections",
+      "source": "reflections.html",
+      "title": "Reflections",
+      "doc_title": "Reflections | Thulisile",
+      "description": "Pause. Look inward. Let truth meet you in the quiet.",
+      "body_class": ""
+    },
+    {
+      "slug": "crossing-the-threshold",
+      "source": "crossing-the-threshold.html",
+      "title": "Crossing the Threshold",
+      "doc_title": "Crossing the Threshold | Thulisile",
+      "description": "Life journeys, legacy, and the woman I am becoming. A September reflection from Thulisile on threshold moments, grief, menopause and carrying who you have become.",
+      "body_class": ""
+    },
+    {
+      "slug": "eternal-echo",
+      "source": "eternal-echo.html",
+      "title": "Eternal Echo",
+      "doc_title": "Eternal Echo | Thulisile",
+      "description": "Carrying the year's wisdom into the next season. A December reflection from Thulisile on grief, menopause, legacy and listening to what the year has been trying to say.",
+      "body_class": ""
+    },
+    {
+      "slug": "harvest-horizons",
+      "source": "harvest-horizons.html",
+      "title": "Harvest Horizons",
+      "doc_title": "Harvest Horizons | Thulisile",
+      "description": "Recalibrate your strategy when life changes the rules. An August reflection from Thulisile on grief, menopause, appearance pressure and quiet vision in leadership.",
+      "body_class": ""
+    },
+    {
+      "slug": "lantern-light-deep-waters",
+      "source": "lantern-light-deep-waters.html",
+      "title": "Lantern Light, Deep Waters",
+      "doc_title": "Lantern Light, Deep Waters | Thulisile",
+      "description": "Reflecting on the year without losing yourself. An October reflection from Thulisile on grief, menopause, leadership and looking back with tenderness.",
+      "body_class": ""
+    },
+    {
+      "slug": "the-lantern-legacy",
+      "source": "the-lantern-legacy.html",
+      "title": "The Lantern Legacy",
+      "doc_title": "The Lantern Legacy | Thulisile",
+      "description": "Five reflections for a KwaZulu-Natal winter. A June practice from Thulisile for slowing down, honouring grief and lighting something forward.",
+      "body_class": ""
+    },
+    {
+      "slug": "twilight-trails",
+      "source": "twilight-trails.html",
+      "title": "Twilight Trails",
+      "doc_title": "Twilight Trails | Thulisile",
+      "description": "Honouring the road behind, preparing the ground ahead. A November reflection from Thulisile on gratitude, grief, menopause and walking the last evenings of the year slowly.",
+      "body_class": ""
+    }
+  ]
+}

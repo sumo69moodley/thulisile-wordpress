@@ -1,0 +1,56 @@
+<section class="page-header">
+  <div class="container">
+    <span class="script-kicker">Writing from the quiet</span>
+    <h1>Blog</h1>
+    <p>Essays, notes, and short pieces on stillness, identity, and leadership.</p>
+  </div>
+</section>
+
+<section class="section-cream">
+  <!-- auto-fill keeps each card at one-third width while there are fewer than three posts -->
+  <div class="card-grid" style="grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));">
+    <a href="{{home}}eternal-echo/" class="card">
+      <div class="card-media"><img src="{{theme}}/assets/images/eternal-echo.jpg" alt="A woman with natural hair sitting in a sunlit window, reading a book in quiet reflection"></div>
+      <span class="eyebrow">Corporate Strategy · 1 Dec 2026</span>
+      <h3>Eternal Echo</h3>
+      <p>Carrying the year's wisdom into the next season, and why December asks us to listen to what the year has been trying to say.</p>
+    </a>
+    <!-- Scheduled post: stays hidden until 1 Nov 2026, 00:00 SAST -->
+    <a href="{{home}}twilight-trails/" class="card" data-publish="2026-11-01T00:00:00+02:00" style="display: none;">
+      <div class="card-media"><img src="{{theme}}/assets/images/twilight-trails.jpg" alt="A woman with a backpack walking alone along a wide, windswept beach beneath cloud-capped mountains"></div>
+      <span class="eyebrow">Life Journeys · 1 Nov 2026</span>
+      <h3>Twilight Trails</h3>
+      <p>Honouring the road behind and preparing the ground ahead, and why November asks us to walk the last evenings of the year slowly.</p>
+    </a>
+    <a href="{{home}}lantern-light-deep-waters/" class="card">
+      <div class="card-media"><img src="{{theme}}/assets/images/lantern-light-deep-waters.jpg" alt="A woman in a floral dress holding a glowing red lantern in a grassy field at dusk"></div>
+      <span class="eyebrow">Reflections · 7 Oct 2026</span>
+      <h3>Lantern Light, Deep Waters</h3>
+      <p>Reflecting on the year without losing yourself, and why looking back should feel like carrying a lantern, not standing trial.</p>
+    </a>
+    <a href="{{home}}crossing-the-threshold/" class="card">
+      <div class="card-media"><img src="{{theme}}/assets/images/crossing-the-threshold.jpg" alt="A woman in a yellow dress lying in a sunlit meadow of wildflowers"></div>
+      <span class="eyebrow">Life Journeys · 1 Sep 2026</span>
+      <h3>Crossing the Threshold</h3>
+      <p>Life journeys, legacy, and the woman I am becoming, and why the question is no longer how to get back to who you were.</p>
+    </a>
+    <a href="{{home}}harvest-horizons/" class="card">
+      <div class="card-media"><img src="{{theme}}/assets/images/harvest-horizons.jpg" alt="A hand brushing through golden wheat in warm sunlight"></div>
+      <span class="eyebrow">Corporate Strategy · 1 Aug 2026</span>
+      <h3>Harvest Horizons</h3>
+      <p>Recalibrate your strategy when life changes the rules, and why grief, menopause and quiet vision call for a new way to lead.</p>
+    </a>
+    <a href="{{home}}the-lantern-legacy/" class="card">
+      <div class="card-media"><img src="{{theme}}/assets/images/the-lantern-legacy.jpg" alt="A hand holding a glowing paper lantern on a beach at dusk"></div>
+      <span class="eyebrow">Reflections · 1 Jun 2026</span>
+      <h3>The Lantern Legacy</h3>
+      <p>Five reflections for a KwaZulu-Natal winter, simple lantern-lit practices for slowing down, honouring grief and lighting something forward.</p>
+    </a>
+  </div>
+  <script>
+    /* Reveal scheduled posts once their publish time has passed */
+    document.querySelectorAll('.card[data-publish]').forEach(function (card) {
+      if (Date.now() >= Date.parse(card.getAttribute('data-publish'))) { card.style.display = ''; }
+    });
+  </script>
+</section>

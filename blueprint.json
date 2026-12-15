@@ -1,0 +1,41 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "Thulisile WordPress preview",
+    "author": "MASK Media"
+  },
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "steps": [
+    {
+      "step": "login",
+      "username": "admin",
+      "password": "password"
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "Thulisile",
+        "blogdescription": "Silence the Noise. Rise in Authenticity.",
+        "permalink_structure": "/%postname%/"
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/sumo69moodley/thulisile-wordpress/main/dist/thulisile.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; wp_set_current_user( 1 ); if ( function_exists( 'thulisile_import_content' ) ) { thulisile_import_content( true ); } $s = get_page_by_path( 'sample-page' ); if ( $s ) { wp_delete_post( $s->ID, true ); }"
+    }
+  ]
+}
